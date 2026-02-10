@@ -510,4 +510,3 @@ Access Kibana at `http://localhost:5601` to:
 ## License
 
 MIT
-
